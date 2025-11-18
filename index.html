@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEG Mods</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <link rel="icon" href="favicon.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="favicon.png" sizes="180x180">
+    <meta name="theme-color" content="#000000">
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="bg-music" autoplay loop>
+        <source src="granturismo.mp3" type="audio/mpeg">
+    </audio>
+    <img id="music-toggle" src="play.png" alt="Play/Pause">
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+        <nav class="floating-nav">
+            <a href="#home" id="logo-link" class="brand" aria-label="JEG Mods" tabindex="0">
+                <img src="jegmodsfix.png" class="nav-logo glow-text logo" alt="JEG Mods">
+            </a>
+            <div class="menu">
+                <a href="#home">Home</a>
+                <a href="#about">Tentang</a>
+                <a href="#service">Layanan</a>
+                <a href="#gallery">Galeri</a>
+                <a href="#contact" class="btn-red">Hubungi Kami</a>
+            </div>
+        </nav>
+
+        <div class="classic-gif slideshow">
+            <img src="F30.gif" class="hero-img fade">
+            <img src="Comfort.gif" class="hero-img fade">
+            <img src="Toyota.gif" class="hero-img fade">
+            <img src="S13.gif" class="hero-img fade">
+            <img src="Nissan.gif" class="hero-img fade">
+
+            <div class="gif-overlay"></div>
+
+            <div class="gif-text">
+                <h1 class="gif-title glow-text" tabindex="0" role="heading" aria-level="1">JEG Mods</h1>
+                <p>JEG Mods menghadirkan layanan modifikasi mobil profesional, dari performa mesin hingga tampilan eksterior yang agresif dan stylish. Setiap proyek kami kerjakan dengan presisi dan kreativitas, memastikan mobil Anda tampil unik, bertenaga, dan siap mencuri perhatian di jalan.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tentang Kami -->
+    <section id="about" class="about-section">
+        <div class="about-text">
+            <h2 class="section-title">Tentang Kami</h2>
+            <p>JEG Mods adalah bengkel modifikasi mobil yang menggabungkan kreativitas, teknologi, dan pengalaman untuk menghadirkan hasil yang unik dan berkualitas tinggi. JEG Mods terdiri dari 3 pendiri utama sekaligus mekanik yang ahli dalam bidang modifikasi. Kami mengkhususkan diri dalam peningkatan performa mesin, desain eksterior agresif, serta modifikasi interior yang nyaman dan stylish. Setiap proyek dikerjakan dengan presisi dan dedikasi, memastikan setiap mobil bukan hanya tampil beda, tetapi juga siap memberikan pengalaman berkendara yang maksimal. Kami percaya bahwa mobil adalah ekspresi diri, dan di JEG Mods, setiap kendaraan diperlakukan layaknya karya seni yang bernyawa.</p>
+        </div>
+        <div class="about-photos">
+            <img src="owner1.jpeg" alt="Justin Gabriel Dihardja" class="owner-photo">
+            <img src="owner2.jpeg" alt="Dionisius Edgar Tyaga Oetomo" class="owner-photo">
+            <img src="owner3.jpeg" alt="Georgerius Axel Batista" class="owner-photo">
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="service" class="service-section">
+        <div class="service-overlay"></div>
+        <div class="service-content">
+            <h2 class="section-title">Layanan</h2>
+            <div class="service-icons">
+                <div class="service-item" data-desc="Kami menyediakan aksesori mobil berkualitas untuk mempercantik dan meningkatkan fungsionalitas kendaraan Anda. Semua produk dipilih dengan standar tinggi dan sesuai tren modifikasi terkini.">
+                    <img src="accessories.png" alt="Accessories">
+                    <p>Menjual Accessories Mobil</p>
+                </div>
+                <div class="service-item" data-desc="Tim mekanik kami ahli dalam perawatan, perbaikan, dan tuning mesin, dari ringan hingga overhaul penuh. Kendaraan Anda akan kembali bertenaga dan siap untuk perjalanan jauh.">
+                    <img src="engine.png" alt="Perbaikan & Tuning Mesin">
+                    <p>Perbaikan & Tuning Mesin</p>
+                </div>
+                <div class="service-item" data-desc="Kami menghadirkan desain interior dan eksterior yang stylish dan sesuai karakter pemilik mobil. Setiap modifikasi dilakukan dengan presisi agar mobil tampil unik dan nyaman.">
+                    <img src="exterior.png" alt="Modifikasi Interior & Eksterior">
+                    <p>Modifikasi Interior & Eksterior</p>
+                </div>
+                <div class="service-item" data-desc="Kami menyediakan sistem audio berkualitas tinggi dan instalasi elektrikal profesional. Mobil Anda akan memiliki suara jernih dan sistem elektrikal yang optimal.">
+                    <img src="audio.png" alt="Sistem Audio & Elektrikal">
+                    <p>Sistem Audio & Elektrikal</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Box deskripsi hover -->
+    <div id="desc-box"></div>
+
+    <!-- Galeri -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">Galeri</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="galeri1.jpg" alt="Galeri 1"></div>
+            <div class="gallery-item"><img src="galeri2.jpg" alt="Galeri 2"></div>
+            <div class="gallery-item"><img src="galeri3.jpg" alt="Galeri 3"></div>
+            <div class="gallery-item"><img src="galeri4.jpeg" alt="Galeri 4"></div>
+            <div class="gallery-item"><img src="galeri5.jpg" alt="Galeri 5"></div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact" class="contact-section">
+        <div class="contact-overlay"></div>
+        <div class="contact-content">
+            <h2 class="section-title">Kontak Kami</h2>
+            <p>Hubungi kami untuk info lebih lanjut:</p>
+            <div class="contact-icons">
+                <a href="https://instagram.com/jegmods" target="_blank">
+                    <img src="instagram.png" alt="Instagram">
+                </a>
+                <a href="https://wa.me/6282249003545" target="_blank">
+                    <img src="whatsapp.png" alt="WhatsApp">
+                </a>
+                <a href="mailto:info@jegmods.com">
+                    <img src="email.png" alt="Email">
+                </a>
+                <a href="https://jegmods.com" target="_blank">
+                    <img src="website.png" alt="Website">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p class="glow-text" tabindex="0" role="contentinfo">&copy; 2025 JEG Mods</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" src="" alt="Lightbox Image">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
